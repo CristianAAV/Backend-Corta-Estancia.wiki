@@ -20,28 +20,34 @@ La evolución de la aplicación debe permitir lograr los siguientes objetivos:
 
 ## Requerimientos
 Dentro del siguiente Enlace encontraremos el [Product Backlog](https://cristian-aav.atlassian.net/jira/software/c/projects/CE1/boards/2/backlog) del proyecto. 
-## [Planificacion](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Backend-Grupo17/wiki/Visi%C3%B3n-del-proyecto)
+## [Planificacion](https://github.com/CristianAAV/Backend-Corta-Estancia/wiki/Visión-del-proyecto)
 
 ## Arquitectura - Sprint 1
 
 ### Diagrama de Contexto
 
-![contexto](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Backend-Grupo17/assets/142269475/c31ed3b7-792d-47ca-bbed-83034cc5eca8)
+![image](https://github.com/CristianAAV/Backend-Corta-Estancia/assets/142316997/bee218e0-b225-40e8-b66a-4b417629d56f)
+
+
 ### Diagrama de Navegacion
 
-![navegacion](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Backend-Grupo17/assets/142269475/79550dd7-87c4-4751-bf57-f8d2fc14df38)
+![image](https://github.com/CristianAAV/Backend-Corta-Estancia/assets/142316997/0f11e2b0-61bd-4e62-b9b9-69851696af7c)
+
 
 ### Diagrama de Clases (dominio)
 
-![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Backend-Grupo17/assets/142316997/c4d61882-9582-40b8-806d-7bd2e55a601a)
+![image](https://github.com/CristianAAV/Backend-Corta-Estancia/assets/142316997/2202a1f5-5cf1-4286-a47d-bb1da4cd852f)
 
 ### Diagrama Componente - conector
 
-![diagrama_componentes](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Backend-Grupo17/assets/142353132/1d099d46-6e5e-47d9-8b95-656d5801fe4f)
+![image](https://github.com/CristianAAV/Backend-Corta-Estancia/assets/142316997/857c6c59-b6dc-43ff-9298-5889647d7143)
+
 
 ### Diagrama de Despliegue
 
-![Diagrama de despliegue corta estancia SEMANA III drawio](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Backend-Grupo17/assets/142238841/9f3bbcb1-69f2-4ea4-a4f2-a797d8097d98)
+
+![image](https://github.com/CristianAAV/Backend-Corta-Estancia/assets/142316997/18c94547-9dc3-4e0a-96ad-cc48f176caec)
+
 
 ## Control de cambios
 Formato ejemplo para control de cambios:
