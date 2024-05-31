@@ -46,6 +46,7 @@ Dentro del siguiente Enlace encontraremos el [Product Backlog](https://cristian-
 ## Control de cambios
 Formato ejemplo para control de cambios:
 | ID | C1 |
+|-|-|
 | Tipo | Tecnología |
 | Cambio | Disponer servicios REST para aplicaciones móviles. |
 | Impacto | Ajuste de las rutas de la aplicación para evitar conflictos. |
